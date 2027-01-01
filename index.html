@@ -3,149 +3,175 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CasaLuxe Interiors — Luxury Interior Design Studio</title>
-<meta name="description" content="CasaLuxe Interiors — elegant home, office and hotel interiors. Browse projects, watch a room transform, read the design blog and book a free consultation.">
+<title>CasaLuxe Interiors — Luxury Interior Design Studio | Demo Website</title>
+<meta name="description" content="CasaLuxe Interiors — elegant home, office and hotel interiors. Browse real projects, drag the before/after slider, take the style quiz and book a free consultation.">
 <meta property="og:title" content="CasaLuxe Interiors — Luxury Interior Design Studio">
 <meta property="og:description" content="Spaces that feel like home, designed like art. 120+ projects delivered.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://picsum.photos/seed/interior-hero/1200/630">
+<meta property="og:image" content="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1600&q=80&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#f7f2ea;--beige:#e9dfcd;--gold:#b9975b;--gold-d:#96742f;--ink:#2b2620;--muted:#6f6455;--white:#fffdf9}
+:root{--cream:#f8f3ea;--beige:#ece1cd;--sand:#e3d5b8;--bronze:#a9803e;--bronze-d:#8a6428;--terra:#b4552d;--ink:#2b241c;--muted:#6f6252;--white:#fffdf8}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.6}
-.demo-badge{position:fixed;top:14px;right:14px;z-index:999;background:#8a6d2b;color:#fff;font-family:Arial,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+body{font-family:'Jost',Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.demo-badge{position:fixed;top:14px;right:14px;z-index:999;background:var(--bronze-d);color:#fff;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.demo-strip{background:var(--bronze-d);color:#fff;text-align:center;font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:7px 12px}
 header{background:var(--white);border-bottom:1px solid var(--beige);position:sticky;top:0;z-index:100}
-.nav{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:18px 24px;flex-wrap:wrap;gap:12px}
-.logo{font-size:28px;letter-spacing:4px;color:var(--ink)}
-.logo span{color:var(--gold)}
-nav a{font-family:Arial,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-left:26px}
-nav a:hover{color:var(--gold-d)}
-.hero{max-width:1200px;margin:0 auto;padding:70px 24px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-.hero h1{font-size:52px;line-height:1.1;font-weight:400}
-.hero h1 em{color:var(--gold-d);font-style:italic}
-.hero p{font-family:Arial,sans-serif;color:var(--muted);margin:20px 0 28px;font-size:16px}
-.btn{display:inline-block;background:var(--gold);color:#fff;font-family:Arial,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:15px 32px;border:none;cursor:pointer;border-radius:2px}
-.btn:hover{background:var(--gold-d)}
-.hero-art{height:420px;border-radius:4px;background:linear-gradient(135deg,#d9c9a8,#b9975b 55%,#7a5c22);position:relative;overflow:hidden}
-.hero-art::after{content:"";position:absolute;inset:24px;border:1px solid rgba(255,255,255,.55);border-radius:2px}
-.hero-art svg{position:absolute;inset:0;margin:auto;width:120px;height:120px;opacity:.85}
-section{max-width:1200px;margin:0 auto;padding:64px 24px}
-.sec-head{text-align:center;margin-bottom:40px}
-.sec-head small{font-family:Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold-d);font-size:12px}
-.sec-head h2{font-size:38px;font-weight:400;margin-top:8px}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.card{background:var(--white);padding:34px 28px;border:1px solid var(--beige);border-radius:4px;text-align:center}
+.nav{max-width:1220px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;flex-wrap:wrap;gap:12px}
+.logo{font-size:28px;letter-spacing:5px;font-family:'Cormorant Garamond',serif;font-weight:700}
+.logo span{color:var(--bronze)}
+nav a{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-left:24px;font-weight:500}
+nav a:hover{color:var(--bronze-d)}
+.nav .btn{margin-left:24px}
+.hero{max-width:1220px;margin:0 auto;padding:64px 24px 72px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero .eyebrow{letter-spacing:4px;text-transform:uppercase;color:var(--bronze-d);font-size:12px;font-weight:600}
+.hero h1{font-size:clamp(40px,5.2vw,62px);line-height:1.08;font-weight:600;margin:14px 0 18px}
+.hero h1 em{color:var(--bronze-d);font-style:italic}
+.hero p{color:var(--muted);font-size:17px;margin-bottom:26px;max-width:520px}
+.btn{display:inline-block;background:var(--bronze);color:#fff;font-size:13px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:15px 32px;border:none;cursor:pointer;border-radius:2px;font-family:'Jost',sans-serif;font-weight:600}
+.btn:hover{background:var(--bronze-d)}
+.btn.ghost{background:transparent;color:var(--bronze-d);border:1px solid var(--bronze);margin-left:12px}
+.hero-art{position:relative}
+.hero-art .main{width:100%;height:480px;object-fit:cover;border-radius:4px;display:block}
+.hero-art .small{position:absolute;left:-36px;bottom:-30px;width:210px;height:150px;object-fit:cover;border:8px solid var(--white);border-radius:4px;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.hero-art .badge-card{position:absolute;right:18px;top:18px;background:var(--white);border-radius:4px;padding:14px 18px;box-shadow:0 10px 26px rgba(0,0,0,.15);text-align:center}
+.hero-art .badge-card b{font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--bronze-d);display:block;line-height:1}
+.hero-art .badge-card span{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+section{max-width:1220px;margin:0 auto;padding:66px 24px}
+.sec-head{text-align:center;margin-bottom:38px}
+.sec-head small{letter-spacing:4px;text-transform:uppercase;color:var(--bronze-d);font-size:12px;font-weight:600}
+.sec-head h2{font-size:clamp(30px,4vw,42px);font-weight:600;margin-top:8px}
+.sec-head p{color:var(--muted);max-width:620px;margin:10px auto 0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--white);padding:34px 28px;border:1px solid var(--beige);border-radius:4px;text-align:center;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(138,100,40,.12)}
 .card .icon{width:64px;height:64px;margin:0 auto 18px;border-radius:50%;background:var(--cream);display:flex;align-items:center;justify-content:center}
-.card h3{font-size:22px;font-weight:400;margin-bottom:10px}
-.card p{font-family:Arial,sans-serif;color:var(--muted);font-size:14px}
-/* Gallery */
+.card h3{font-size:23px;font-weight:600;margin-bottom:10px}
+.card p{color:var(--muted);font-size:14px}
+.card .from{margin-top:12px;color:var(--bronze-d);font-weight:600;font-size:14px}
 .filters{text-align:center;margin-bottom:28px}
-.filters button{font-family:Arial,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;background:transparent;border:1px solid var(--gold);color:var(--gold-d);padding:10px 22px;margin:4px;cursor:pointer;border-radius:999px}
-.filters button.active,.filters button:hover{background:var(--gold);color:#fff}
+.filters button{font-size:12px;letter-spacing:2px;text-transform:uppercase;background:transparent;border:1px solid var(--bronze);color:var(--bronze-d);padding:10px 22px;margin:4px;cursor:pointer;border-radius:999px;font-family:'Jost',sans-serif;font-weight:600}
+.filters button.active,.filters button:hover{background:var(--bronze);color:#fff}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.tile{height:260px;border-radius:4px;position:relative;overflow:hidden;cursor:pointer}
-.tile span{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font-family:Arial,sans-serif;font-size:14px;letter-spacing:1px}
-.tile.modern{background:linear-gradient(135deg,#cfd8dc,#90a4ae 60%,#546e7a)}
-.tile.classic{background:linear-gradient(135deg,#e6d5b8,#b9975b 60%,#6d4c1f)}
-.tile.minimal{background:linear-gradient(135deg,#f5f5f5,#d7d7d7 60%,#9e9e9e)}
+.tile{height:270px;border-radius:4px;position:relative;overflow:hidden;cursor:pointer}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.tile:hover img{transform:scale(1.05)}
+.tile span{position:absolute;left:0;right:0;bottom:0;padding:36px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font-size:14px;letter-spacing:1px}
 .tile.hidden{display:none}
-/* Before / After slider */
-.ba-wrap{max-width:820px;margin:0 auto;position:relative;height:380px;border-radius:4px;overflow:hidden;user-select:none}
-.ba-after{position:absolute;inset:0;background:linear-gradient(135deg,#3e2723,#8d6e63 55%,#d7ccc8)}
-.ba-before{position:absolute;inset:0;background:linear-gradient(135deg,#b0bec5,#eceff1 55%,#90a4ae);clip-path:inset(0 50% 0 0)}
-.ba-label{position:absolute;top:14px;font-family:Arial,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;background:rgba(0,0,0,.55);color:#fff;padding:6px 12px;border-radius:999px}
+.ba-wrap{max-width:860px;margin:0 auto;position:relative;height:420px;border-radius:4px;overflow:hidden;user-select:none;box-shadow:0 16px 40px rgba(0,0,0,.15)}
+.ba-after{position:absolute;inset:0}
+.ba-after img{width:100%;height:100%;object-fit:cover;display:block}
+.ba-before{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
+.ba-before img{width:100%;height:100%;object-fit:cover;display:block}
+.ba-label{position:absolute;top:14px;font-size:12px;letter-spacing:2px;text-transform:uppercase;background:rgba(0,0,0,.55);color:#fff;padding:6px 12px;border-radius:999px}
 .ba-label.b{left:14px}.ba-label.a{right:14px}
 .ba-handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;cursor:ew-resize;transform:translateX(-50%)}
-.ba-handle::after{content:"<>";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:var(--gold-d);font-family:Arial,sans-serif;font-weight:bold;font-size:13px;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3)}
-.ba-note{text-align:center;font-family:Arial,sans-serif;color:var(--muted);font-size:13px;margin-top:14px}
-/* Quiz */
-.quiz{background:var(--white);border:1px solid var(--beige);border-radius:4px;max-width:720px;margin:0 auto;padding:36px;text-align:center}
-.quiz h3{font-size:26px;font-weight:400;margin-bottom:8px}
-.quiz p{font-family:Arial,sans-serif;color:var(--muted);font-size:14px;margin-bottom:20px}
+.ba-handle::after{content:"\2194";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:var(--bronze-d);font-weight:bold;font-size:15px;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.ba-note{text-align:center;color:var(--muted);font-size:13px;margin-top:14px}
+.quiz{background:var(--white);border:1px solid var(--beige);border-radius:4px;max-width:760px;margin:56px auto 0;padding:38px;text-align:center}
+.quiz h3{font-size:28px;font-weight:600;margin-bottom:6px}
+.quiz .q-step{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--bronze-d);font-weight:600}
+.quiz p{color:var(--muted);font-size:14px;margin:8px 0 20px}
 .quiz .opts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.quiz .opts button{font-family:Arial,sans-serif;padding:12px 22px;border:1px solid var(--gold);background:transparent;color:var(--gold-d);cursor:pointer;border-radius:999px;font-size:14px}
-.quiz .opts button:hover,.quiz .opts button.sel{background:var(--gold);color:#fff}
-#quizResult{margin-top:20px;font-size:18px;color:var(--gold-d);min-height:28px}
-/* Form */
-form{background:var(--white);border:1px solid var(--beige);border-radius:4px;max-width:720px;margin:0 auto;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
-form .full{grid-column:1/-1}
-label{font-family:Arial,sans-serif;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #d8cdb8;border-radius:2px;font-family:Arial,sans-serif;font-size:15px;background:var(--cream)}
-#formMsg{grid-column:1/-1;text-align:center;font-family:Arial,sans-serif;color:#2e7d32;font-weight:bold;min-height:22px}
-footer{background:var(--ink);color:#cfc4ae;text-align:center;padding:36px 24px;font-family:Arial,sans-serif;font-size:14px}
-footer b{color:#fff;letter-spacing:3px}
-@media(max-width:820px){.hero{grid-template-columns:1fr;padding:40px 24px}.hero h1{font-size:38px}.services,.gallery{grid-template-columns:1fr}form{grid-template-columns:1fr}.hero-art{height:280px}}
-
+.quiz .opts button{padding:12px 22px;border:1px solid var(--bronze);background:transparent;color:var(--bronze-d);cursor:pointer;border-radius:999px;font-size:14px;font-family:'Jost',sans-serif;font-weight:600}
+.quiz .opts button:hover,.quiz .opts button.sel{background:var(--bronze);color:#fff}
+#quizResult{margin-top:20px;font-size:19px;color:var(--bronze-d);min-height:28px;font-family:'Cormorant Garamond',serif;font-weight:600}
+.vid-wrap{max-width:860px;margin:0 auto}
+.vid-wrap video{width:100%;border-radius:4px;display:block;background:#000}
+form.book{background:var(--white);border:1px solid var(--beige);border-radius:4px;max-width:760px;margin:0 auto;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form.book .full{grid-column:1/-1}
+label{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px;font-weight:600}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d8cdb8;border-radius:2px;font-size:15px;background:var(--cream);font-family:'Jost',sans-serif;color:var(--ink)}
+#formMsg{grid-column:1/-1;text-align:center;color:#2e7d32;font-weight:600;min-height:22px}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.testis blockquote{background:var(--white);border:1px solid var(--beige);border-top:3px solid var(--bronze);border-radius:4px;padding:26px;font-style:italic;color:#4a4034}
+.testis cite{display:block;margin-top:14px;font-style:normal;color:var(--bronze-d);font-size:14px;letter-spacing:1px;font-weight:600}
+.sample-note{text-align:center;color:var(--muted);font-size:13px;margin-top:20px}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.blog-card{background:var(--white);border:1px solid var(--beige);border-radius:4px;overflow:hidden;text-align:left}
+.blog-card img{width:100%;height:180px;object-fit:cover;display:block}
+.blog-card .b-body{padding:20px}
+.blog-card h3{font-size:21px;margin:6px 0;font-weight:600}
+.blog-card .b-date{color:var(--bronze-d);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600}
+.blog-card p{color:var(--muted);font-size:14px;margin:8px 0}
+.blog-card .more-text{display:none}
+.blog-card button{background:none;border:0;color:var(--bronze-d);cursor:pointer;font-weight:700;padding:0;font-size:14px;font-family:'Jost',sans-serif}
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.shop-item{background:var(--white);border:1px solid var(--beige);border-radius:4px;overflow:hidden;text-align:center;padding-bottom:20px}
+.shop-item img{width:100%;height:170px;object-fit:cover;display:block}
+.shop-item h3{font-size:20px;margin:14px 0 4px;font-weight:600}
+.shop-item .s-price{color:var(--bronze-d);font-weight:700;font-size:18px}
+.shop-item p{color:var(--muted);font-size:14px;padding:0 16px;margin:6px 0 14px}
+.shop-item .btn{font-size:12px;padding:12px 22px}
+.cart-bar{display:none;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:#e8f5e9;border:1px solid #a5d6a7;color:#2e7d32;border-radius:4px;padding:12px 18px;font-weight:700;margin-bottom:20px}
+.cart-bar a{color:#2e7d32}
+.incl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;text-align:left}
+.incl-item{background:var(--white);border:1px solid var(--beige);border-radius:4px;padding:16px 18px;font-size:15px}
+.incl-item b{color:var(--bronze-d)}
+.map-wrap iframe{width:100%;height:340px;border:1px solid var(--beige);border-radius:4px}
+.news-box{max-width:560px;margin:0 auto;background:var(--white);border:1px solid var(--beige);border-radius:4px;padding:38px;text-align:center}
+.news-box form{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;justify-content:center}
+.news-box input{flex:1;min-width:220px;padding:13px;border:1px solid #d8cdb8;border-radius:2px;font-size:15px;background:var(--cream)}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;align-items:center}
+.share-row span{color:var(--muted);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:600}
+.share-btn{border:1px solid var(--bronze);background:transparent;color:var(--bronze-d);border-radius:999px;padding:8px 16px;cursor:pointer;font-size:13px;font-weight:700;font-family:'Jost',sans-serif}
+.share-btn:hover{background:var(--bronze);color:#fff}
 .wa-float{position:fixed;right:18px;bottom:18px;z-index:1000;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.35);text-decoration:none}
 .wa-float svg{width:32px;height:32px;fill:#fff}
 .wa-float:hover{transform:scale(1.08)}
-.vid-wrap{max-width:860px;margin:0 auto}
-.vid-wrap video{width:100%;border-radius:4px;display:block;background:#000}
-.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;align-items:center;font-family:Arial,sans-serif}
-.share-row span{color:var(--muted);font-size:12px;letter-spacing:2px;text-transform:uppercase}
-.share-btn{border:1px solid var(--gold);background:transparent;color:var(--gold-d);border-radius:999px;padding:8px 16px;cursor:pointer;font-size:13px;font-weight:700;font-family:Arial,sans-serif}
-.share-btn:hover{background:var(--gold);color:#fff}
-.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.blog-card{background:var(--white);border:1px solid var(--beige);border-radius:4px;overflow:hidden;text-align:left}
-.blog-card img{width:100%;height:170px;object-fit:cover;display:block}
-.blog-card .b-body{padding:20px}
-.blog-card h3{font-size:20px;margin:6px 0}
-.blog-card .b-date{font-family:Arial,sans-serif;color:var(--gold-d);font-size:11px;letter-spacing:2px;text-transform:uppercase}
-.blog-card p{font-family:Arial,sans-serif;color:var(--muted);font-size:14px;margin:8px 0}
-.blog-card .more-text{display:none}
-.blog-card button{background:none;border:0;color:var(--gold-d);cursor:pointer;font-weight:700;padding:0;font-size:14px;font-family:Arial,sans-serif}
-.shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.shop-item{background:var(--white);border:1px solid var(--beige);border-radius:4px;overflow:hidden;text-align:center;padding-bottom:20px}
-.shop-item img{width:100%;height:160px;object-fit:cover;display:block}
-.shop-item h3{font-size:20px;margin:14px 0 4px}
-.shop-item .s-price{color:var(--gold-d);font-weight:700;font-size:18px;font-family:Arial,sans-serif}
-.shop-item p{font-family:Arial,sans-serif;color:var(--muted);font-size:14px;padding:0 16px;margin:6px 0 14px}
-.shop-item .btn{font-size:12px;padding:12px 22px}
-.cart-bar{display:none;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:#e8f5e9;border:1px solid #a5d6a7;color:#2e7d32;border-radius:4px;padding:12px 18px;font-weight:700;font-family:Arial,sans-serif;margin-bottom:20px}
-.cart-bar a{color:#2e7d32}
-.incl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;text-align:left}
-.incl-item{background:var(--white);border:1px solid var(--beige);border-radius:4px;padding:16px 18px;font-size:15px;font-family:Arial,sans-serif}
-.incl-item b{color:var(--gold-d)}
-.map-wrap iframe{width:100%;height:340px;border:1px solid var(--beige);border-radius:4px}
-.news-box{max-width:560px;margin:0 auto;background:var(--white);border:1px solid var(--beige);border-radius:4px;padding:36px;text-align:center}
-.news-box form{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;justify-content:center}
-.news-box input{flex:1;min-width:220px;padding:13px;border:1px solid #d8cdb8;border-radius:2px;font-family:Arial,sans-serif;font-size:15px;background:var(--cream)}
-footer.site-min a{color:#fff}
-footer.site-min .f-links{margin:14px 0}
-footer.site-min p{margin-top:10px}
+footer{background:var(--ink);color:#cfc4ae;padding:0}
+.f-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;max-width:1220px;margin:0 auto;padding:44px 24px 20px}
+.f-cols h4{color:#fff;letter-spacing:2px;text-transform:uppercase;font-size:13px;margin-bottom:12px}
+.f-cols a{color:#cfc4ae;text-decoration:none;display:block;padding:4px 0;font-size:14px}
+.f-cols a:hover{color:#fff}
+.f-cols p{color:#cfc4ae;font-size:14px}
+.f-bottom{border-top:1px solid #4a4034;text-align:center;padding:18px 24px;color:#cfc4ae;font-size:14px}
+.f-bottom a{color:#fff;text-decoration:none}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding:40px 24px}.services,.gallery{grid-template-columns:1fr}form.book{grid-template-columns:1fr}.hero-art .small{display:none}.hero-art .main{height:320px}.ba-wrap{height:300px}.nav .btn{margin-left:0}}
 </style>
 </head>
 <body>
 <div class="demo-badge">Demo Website</div>
+<div class="demo-strip">Demo Website — Sample Interior Design Studio</div>
 <header><div class="nav">
   <div class="logo">CASA<span>LUXE</span></div>
-  <nav><a href="#services">Services</a><a href="#gallery">Projects</a><a href="#transform">Before / After</a><a href="#book">Book a Consultation</a></nav>
+  <nav><a href="#services">Services</a><a href="#gallery">Projects</a><a href="#transform">Before / After</a><a href="#blog">Journal</a><a href="#book">Book a Consultation</a></nav>
+  <a class="btn" href="#book">Free Consultation</a>
 </div></header>
 
 <div class="hero">
   <div>
+    <div class="eyebrow">Interior Design Studio &nbsp;·&nbsp; Est. 2014</div>
     <h1>Spaces That Feel Like <em>Home</em>, Designed Like <em>Art</em>.</h1>
     <p>CasaLuxe Interiors crafts elegant, liveable spaces for homes, offices and hotels — from the first sketch to the final cushion. 120+ projects delivered across the city.</p>
     <a class="btn" href="#book">Book a Free Consultation</a>
+    <a class="btn ghost" href="#gallery">See Our Projects</a>
     <div class="share-row"><span>Share this page:</span><button class="share-btn" type="button" onclick="shareDemo('facebook')">Facebook</button><button class="share-btn" type="button" onclick="shareDemo('instagram')">Instagram</button><button class="share-btn" type="button" onclick="shareDemo('whatsapp')">WhatsApp</button><button class="share-btn" type="button" onclick="shareDemo('x')">X</button></div>
   </div>
-  <div class="hero-art"><img src="https://picsum.photos/seed/interior-hero/800/600" alt="Elegant CasaLuxe living room" style="width:100%;height:100%;object-fit:cover;display:block" loading="lazy"></div>
+  <div class="hero-art">
+    <img class="main" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1600&q=80&auto=format&fit=crop" alt="Luxury CasaLuxe living room with designer furniture" loading="lazy">
+    <img class="small" src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&q=80&auto=format&fit=crop" alt="Designer armchair in a styled living room corner" loading="lazy">
+    <div class="badge-card"><b>120+</b><span>Projects Done</span></div>
+  </div>
 </div>
 
 <section id="services">
-  <div class="sec-head"><small>What We Do</small><h2>Our Services</h2></div>
+  <div class="sec-head"><small>What We Do</small><h2>Our Services</h2><p>Six ways we transform a space — every project starts with a free consultation and a fixed, honest quote.</p></div>
   <div class="services">
-    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div><h3>Full Home Design</h3><p>Complete interiors for villas and apartments — layout, lighting, furniture and finishes, end to end.</p></div>
-    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div><h3>Space Planning</h3><p>Smart floor plans that make small rooms feel generous and large rooms feel warm and balanced.</p></div>
-    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div><h3>Styling &amp; Decor</h3><p>Colour palettes, art, textiles and accessories chosen to match your taste and your budget.</p></div>
-    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 21v-2M17 21v-2"/></svg></div><h3>Office &amp; Commercial</h3><p>Workspaces, restaurants and hotels designed to impress clients and keep teams comfortable.</p></div>
-    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><path d="M4 20h16M6 20V9a6 6 0 0 1 12 0v11M9 20v-5h6v5"/></svg></div><h3>Kitchen &amp; Bath Design</h3><p>Beautiful, hard-working kitchens and bathrooms — smart storage, stone, light and detail.</p></div>
-    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>3D Visualisation</h3><p>Photorealistic 3D renders of your rooms before a single wall is touched — no surprises.</p></div>
+    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div><h3>Full Home Design</h3><p>Complete interiors for villas and apartments — layout, lighting, furniture and finishes, end to end.</p><div class="from">From $2,400</div></div>
+    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div><h3>Space Planning</h3><p>Smart floor plans that make small rooms feel generous and large rooms feel warm and balanced.</p><div class="from">From $450</div></div>
+    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div><h3>Styling &amp; Decor</h3><p>Colour palettes, art, textiles and accessories chosen to match your taste and your budget.</p><div class="from">From $350</div></div>
+    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 21v-2M17 21v-2"/></svg></div><h3>Office &amp; Commercial</h3><p>Workspaces, restaurants and hotels designed to impress clients and keep teams comfortable.</p><div class="from">From $1,900</div></div>
+    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><path d="M4 20h16M6 20V9a6 6 0 0 1 12 0v11M9 20v-5h6v5"/></svg></div><h3>Kitchen &amp; Bath Design</h3><p>Beautiful, hard-working kitchens and bathrooms — smart storage, stone, light and detail.</p><div class="from">From $1,200</div></div>
+    <div class="card"><div class="icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#96742f" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>3D Visualisation</h3><p>Photorealistic 3D renders of your rooms before a single wall is touched — no surprises.</p><div class="from">From $180</div></div>
   </div>
 </section>
 
 <section id="gallery">
-  <div class="sec-head"><small>Our Work</small><h2>Project Gallery</h2></div>
+  <div class="sec-head"><small>Our Work</small><h2>Project Gallery</h2><p>Real rooms, real projects. Filter by style to find the look you love.</p></div>
   <div class="filters">
     <button class="active" data-filter="all">All Styles</button>
     <button data-filter="modern">Modern</button>
@@ -153,52 +179,61 @@ footer.site-min p{margin-top:10px}
     <button data-filter="minimal">Minimalist</button>
   </div>
   <div class="gallery" id="gallery">
-    <div class="tile modern" data-style="modern" style="background:linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.3)),url('https://picsum.photos/seed/interior-1/800/600') center/cover"><span>Modern — Skyline Penthouse Living Room</span></div>
-    <div class="tile classic" data-style="classic" style="background:linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.3)),url('https://picsum.photos/seed/interior-2/800/600') center/cover"><span>Classic — Heritage Villa Library</span></div>
-    <div class="tile minimal" data-style="minimal" style="background:linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.3)),url('https://picsum.photos/seed/interior-3/800/600') center/cover"><span>Minimalist — White Studio Apartment</span></div>
-    <div class="tile modern" data-style="modern" style="background:linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.3)),url('https://picsum.photos/seed/interior-4/800/600') center/cover"><span>Modern — Glass Office Lounge</span></div>
-    <div class="tile classic" data-style="classic"><span>Classic — Royal Dining Room</span></div>
-    <div class="tile minimal" data-style="minimal"><span>Minimalist — Calm Bedroom Suite</span></div>
+    <div class="tile" data-style="modern"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1600&q=80&auto=format&fit=crop" alt="Modern living room with grey sofa and plants" loading="lazy"><span>Modern — Skyline Penthouse Living Room</span></div>
+    <div class="tile" data-style="classic"><img src="https://images.unsplash.com/photo-1615873968403-89e068629265?w=1600&q=80&auto=format&fit=crop" alt="Classic elegant interior with warm tones" loading="lazy"><span>Classic — Heritage Villa Library</span></div>
+    <div class="tile" data-style="minimal"><img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=1600&q=80&auto=format&fit=crop" alt="Dining room with green chairs" loading="lazy"><span>Minimalist — White Studio Apartment</span></div>
+    <div class="tile" data-style="modern"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80&auto=format&fit=crop" alt="Modern house exterior at dusk" loading="lazy"><span>Modern — Glass House Exterior</span></div>
+    <div class="tile" data-style="classic"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=1600&q=80&auto=format&fit=crop" alt="Orange sofa with cushions" loading="lazy"><span>Classic — Royal Bedroom Suite</span></div>
+    <div class="tile" data-style="minimal"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&q=80&auto=format&fit=crop" alt="Modern living room with grey sofa" loading="lazy"><span>Minimalist — Calm Kitchen &amp; Dining</span></div>
   </div>
 </section>
 
-
 <section id="video">
   <div class="sec-head"><small>Watch The Craft</small><h2>See A Living Room Come To Life</h2></div>
-  <p style="text-align:center;font-family:Arial,sans-serif;color:var(--muted);margin-bottom:24px">A slow tour through a bright, modern living room — the light, the textures and the furniture working together exactly as our designers planned it.</p>
-  <div class="vid-wrap"><video controls preload="metadata" poster="https://picsum.photos/seed/interior-video/800/600"><source src="https://videos.pexels.com/video-files/7533207/7533207-hd_1920_1080_30fps.mp4" type="video/mp4">Your browser does not support the video tag. Watch the clip on <a href="https://www.pexels.com/video/a-modern-living-room-7533207/" target="_blank" rel="noopener">Pexels</a>.</video></div>
-  <p style="text-align:center;font-family:Arial,sans-serif;color:var(--muted);margin-top:14px;font-size:13px">Video: Pexels — a modern living room interior.</p>
+  <p style="text-align:center;color:var(--muted);margin-bottom:24px">A slow tour through a bright, modern living room — the light, the textures and the furniture working together exactly as our designers planned it.</p>
+  <div class="vid-wrap"><video controls preload="metadata" poster="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1600&q=80&auto=format&fit=crop"><source src="https://videos.pexels.com/video-files/7533207/7533207-hd_1920_1080_30fps.mp4" type="video/mp4">Your browser does not support the video tag. Watch the clip on <a href="https://www.pexels.com/video/a-modern-living-room-7533207/" target="_blank" rel="noopener">Pexels</a>.</video></div>
+  <p style="text-align:center;color:var(--muted);margin-top:14px;font-size:13px">Video: Pexels — a modern living room interior.</p>
 </section>
 
 <section id="transform">
-  <div class="sec-head"><small>See The Difference</small><h2>Before &amp; After</h2></div>
+  <div class="sec-head"><small>See The Difference</small><h2>Before &amp; After</h2><p>Drag the handle across this real project photo to see how a dark, dated room became a bright CasaLuxe living space.</p></div>
   <div class="ba-wrap" id="baWrap">
-    <div class="ba-after"></div>
-    <div class="ba-before" id="baBefore"></div>
+    <div class="ba-after"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1600&q=80&auto=format&fit=crop" alt="Living room after the CasaLuxe redesign"></div>
+    <div class="ba-before" id="baBefore"><img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1600&q=80&auto=format&fit=crop" alt="Living room before the redesign"></div>
     <span class="ba-label b">Before</span><span class="ba-label a">After</span>
     <div class="ba-handle" id="baHandle"></div>
   </div>
   <p class="ba-note">Drag the handle left or right to compare the transformation.</p>
 
-  <div class="quiz" style="margin-top:56px">
-    <h3>Find Your Style</h3>
-    <p>Answer one question — which room mood feels most like you?</p>
-    <div class="opts">
-      <button data-style="Modern">Bold &amp; Sleek</button>
-      <button data-style="Classic">Warm &amp; Timeless</button>
-      <button data-style="Minimalist">Calm &amp; Clean</button>
+  <div class="quiz">
+    <div class="q-step" id="quizStep">Question 1 of 3</div>
+    <h3 id="quizQ">Find Your Style</h3>
+    <p id="quizSub">Answer three quick questions and we will match your design style.</p>
+    <div class="opts" id="quizOpts">
+      <button data-v="modern">Bold &amp; Sleek</button>
+      <button data-v="classic">Warm &amp; Timeless</button>
+      <button data-v="minimal">Calm &amp; Clean</button>
     </div>
     <div id="quizResult"></div>
   </div>
 </section>
 
+<section id="testimonials">
+  <div class="sec-head"><small>Kind Words</small><h2>What Clients Say</h2></div>
+  <div class="testis">
+    <blockquote>"CasaLuxe turned our dull flat into a home we are proud to show off. The 3D renders meant there were no surprises at all."<cite>— Zainab &amp; Bilal, DHA</cite></blockquote>
+    <blockquote>"They listened first and designed second. Our office now impresses every client who walks in."<cite>— Daniyal R., Business Owner</cite></blockquote>
+    <blockquote>"From the first sketch to the final cushion, everything was on time and on budget. Worth every rupee."<cite>— Sara M., Clifton</cite></blockquote>
+  </div>
+  <p class="sample-note">Sample reviews shown to demonstrate the demo design — not real client testimonials.</p>
+</section>
 
 <section id="blog">
   <div class="sec-head"><small>From The Journal</small><h2>Design Blog</h2></div>
   <div class="blog-grid">
-    <article class="blog-card"><img src="https://picsum.photos/seed/interior-blog-1/800/600" alt="Small living room with clever storage" loading="lazy"><div class="b-body"><div class="b-date">Dec 18, 2026 • Small Spaces</div><h3>Small Living Room, Big Ideas</h3><p>Three layout tricks that make a compact lounge feel generous without knocking down a wall.</p><p class="more-text">Float the sofa off the wall, choose one large rug instead of several small ones, and let a single tall bookcase draw the eye upward. The room reads bigger the moment the floor is visible — and a mirror opposite the window doubles the daylight for free.</p><button type="button" onclick="togglePost(this)">Read more</button></div></article>
-    <article class="blog-card"><img src="https://picsum.photos/seed/interior-blog-2/800/600" alt="Warm neutral bedroom in beige tones" loading="lazy"><div class="b-body"><div class="b-date">Dec 09, 2026 • Colour</div><h3>Warm Neutrals Are Back</h3><p>Cool grey had a long run. Here is how to layer creams, camel and walnut without the room feeling flat.</p><p class="more-text">The secret is texture, not colour: boucle against smooth oak, linen beside brass, a rough plaster wall behind a soft sofa. Keep the palette to three warm tones and let materials do the talking — the room will feel calm, expensive and easy to live in.</p><button type="button" onclick="togglePost(this)">Read more</button></div></article>
-    <article class="blog-card"><img src="https://picsum.photos/seed/interior-blog-3/800/600" alt="Cosy reading nook with armchair and lamp" loading="lazy"><div class="b-body"><div class="b-date">Nov 28, 2026 • Styling</div><h3>How We Style A Reading Nook</h3><p>One chair, one lamp, one small table — and the five details that turn a corner into your favourite spot.</p><p class="more-text">Start with the chair you actually sit in, not the one that photographs best. Add a lamp at shoulder height, a side table within arm's reach, a throw for cold evenings and a stack of the books you are really reading. A nook only works when it is used every day.</p><button type="button" onclick="togglePost(this)">Read more</button></div></article>
+    <article class="blog-card"><img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=1600&q=80&auto=format&fit=crop" alt="Small living room with clever storage" loading="lazy"><div class="b-body"><div class="b-date">Dec 18, 2026 • Small Spaces</div><h3>Small Living Room, Big Ideas</h3><p>Three layout tricks that make a compact lounge feel generous without knocking down a wall.</p><p class="more-text">Float the sofa off the wall, choose one large rug instead of several small ones, and let a single tall bookcase draw the eye upward. The room reads bigger the moment the floor is visible — and a mirror opposite the window doubles the daylight for free.</p><button type="button" onclick="togglePost(this)">Read more</button></div></article>
+    <article class="blog-card"><img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=1600&q=80&auto=format&fit=crop" alt="Warm neutral bedroom in beige tones" loading="lazy"><div class="b-body"><div class="b-date">Dec 09, 2026 • Colour</div><h3>Warm Neutrals Are Back</h3><p>Cool grey had a long run. Here is how to layer creams, camel and walnut without the room feeling flat.</p><p class="more-text">The secret is texture, not colour: boucle against smooth oak, linen beside brass, a rough plaster wall behind a soft sofa. Keep the palette to three warm tones and let materials do the talking — the room will feel calm, expensive and easy to live in.</p><button type="button" onclick="togglePost(this)">Read more</button></div></article>
+    <article class="blog-card"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1600&q=80&auto=format&fit=crop" alt="Cosy kitchen corner with warm light" loading="lazy"><div class="b-body"><div class="b-date">Nov 28, 2026 • Styling</div><h3>How We Style A Reading Nook</h3><p>One chair, one lamp, one small table — and the five details that turn a corner into your favourite spot.</p><p class="more-text">Start with the chair you actually sit in, not the one that photographs best. Add a lamp at shoulder height, a side table within arm's reach, a throw for cold evenings and a stack of the books you are really reading. A nook only works when it is used every day.</p><button type="button" onclick="togglePost(this)">Read more</button></div></article>
   </div>
 </section>
 
@@ -206,15 +241,14 @@ footer.site-min p{margin-top:10px}
   <div class="sec-head"><small>Shop The Look</small><h2>Pieces From Our Projects</h2></div>
   <div class="cart-bar" id="cartBar"><span id="cartCount">0 items</span><span>Total: <span id="cartTotal">$0</span></span><a href="#book">Checkout with your consultation &rarr;</a></div>
   <div class="shop-grid">
-    <div class="shop-item"><img src="https://picsum.photos/seed/interior-shop-1/800/600" alt="Velvet armchair" loading="lazy"><h3>Velvet Armchair</h3><p>Emerald velvet, solid oak legs — the chair from our Skyline Penthouse project.</p><div class="s-price">$320</div><br><button class="btn" type="button" onclick="addToCart('Velvet Armchair',320,this)">Add to Cart</button></div>
-    <div class="shop-item"><img src="https://picsum.photos/seed/interior-shop-2/800/600" alt="Brass floor lamp" loading="lazy"><h3>Brass Floor Lamp</h3><p>Warm brass arc lamp with dimmer — reading light, done beautifully.</p><div class="s-price">$140</div><br><button class="btn" type="button" onclick="addToCart('Brass Floor Lamp',140,this)">Add to Cart</button></div>
-    <div class="shop-item"><img src="https://picsum.photos/seed/interior-shop-3/800/600" alt="Handwoven rug" loading="lazy"><h3>Handwoven Rug</h3><p>Hand-knotted wool rug in warm neutrals, 160&times;230 cm.</p><div class="s-price">$210</div><br><button class="btn" type="button" onclick="addToCart('Handwoven Rug',210,this)">Add to Cart</button></div>
+    <div class="shop-item"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&q=80&auto=format&fit=crop" alt="Velvet armchair" loading="lazy"><h3>Velvet Armchair</h3><p>Emerald velvet, solid oak legs — the chair from our Skyline Penthouse project.</p><div class="s-price">$320</div><br><button class="btn" type="button" onclick="addToCart('Velvet Armchair',320,this)">Add to Cart</button></div>
+    <div class="shop-item"><img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1600&q=80&auto=format&fit=crop" alt="Elegant bedroom styling" loading="lazy"><h3>Linen Bedding Set</h3><p>Stonewashed linen in warm neutrals — the calm bedroom look, ready to take home.</p><div class="s-price">$140</div><br><button class="btn" type="button" onclick="addToCart('Linen Bedding Set',140,this)">Add to Cart</button></div>
+    <div class="shop-item"><img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=1600&q=80&auto=format&fit=crop" alt="Handwoven rug in a styled bedroom" loading="lazy"><h3>Handwoven Rug</h3><p>Hand-knotted wool rug in warm neutrals, 160&times;230 cm.</p><div class="s-price">$210</div><br><button class="btn" type="button" onclick="addToCart('Handwoven Rug',210,this)">Add to Cart</button></div>
   </div>
 </section>
 
 <section id="included">
-  <div class="sec-head"><small>Everything Included</small><h2>What's Included In Your Website</h2></div>
-  <p style="text-align:center;font-family:Arial,sans-serif;color:var(--muted);margin-bottom:28px">This demo already includes everything listed below — try the blog, share buttons, map, forms and shop on this very page.</p>
+  <div class="sec-head"><small>Everything Included</small><h2>What's Included In Your Website</h2><p>This demo already includes everything listed below — try the blog, share buttons, map, forms and shop on this very page.</p></div>
   <div class="incl-grid">
     <div class="incl-item"><b>&#10003; Fully responsive design</b><br>Looks perfect on phones, tablets and desktops.</div>
     <div class="incl-item"><b>&#10003; Blog integration</b><br>Built-in design journal with posts, dates and categories.</div>
@@ -238,15 +272,15 @@ footer.site-min p{margin-top:10px}
 
 <section id="newsletter">
   <div class="news-box">
-    <h2 style="font-size:28px">The CasaLuxe Letter</h2>
-    <p style="font-family:Arial,sans-serif;color:var(--muted)">One thoughtful design idea in your inbox every month. No spam, ever.</p>
+    <h2 style="font-size:30px">The CasaLuxe Letter</h2>
+    <p style="color:var(--muted)">One thoughtful design idea in your inbox every month. No spam, ever.</p>
     <form onsubmit="subNews(event)"><input type="email" required placeholder="Your email address" aria-label="Email address"><button class="btn" type="submit">Subscribe</button></form>
   </div>
 </section>
 
 <section id="book">
   <div class="sec-head"><small>Start Your Project</small><h2>Book a Consultation</h2></div>
-  <form id="bookForm">
+  <form class="book" id="bookForm">
     <div><label>Full Name</label><input type="text" id="fName" required placeholder="Your name"></div>
     <div><label>Phone / Email</label><input type="text" id="fContact" required placeholder="How do we reach you?"></div>
     <div><label>Service Needed</label><select id="fService"><option>Full Home Design</option><option>Space Planning</option><option>Styling &amp; Decor</option><option>Office / Commercial</option></select></div>
@@ -257,12 +291,17 @@ footer.site-min p{margin-top:10px}
   </form>
 </section>
 
-<footer class="site-min">
-  <b>CASALUXE INTERIORS</b>
-  <p>Elegant interiors, beautifully delivered. &nbsp;|&nbsp; hello@casaluxe-demo.example &nbsp;|&nbsp; Mon–Sat, 10am–7pm</p>
-  <p class="f-links"><a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website" target="_blank" rel="noopener">Hire Me on Fiverr</a> &nbsp;·&nbsp; <a href="mailto:ruffy18121618@gmail.com">ruffy18121618@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/ruffy_web_studio" target="_blank" rel="noopener">@ruffy_web_studio</a> &nbsp;·&nbsp; <a href="https://wa.me/923053702871" target="_blank" rel="noopener">WhatsApp: +92 305 3702871</a> &nbsp;·&nbsp; <a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/" target="_blank" rel="noopener">Official Website</a></p>
-  <p><a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/">Demo Website By Ruffy Web Studio</a></p>
+<footer>
+  <div class="f-cols">
+    <div><h4>CasaLuxe Interiors</h4><p>Elegant interiors, beautifully delivered. Homes, offices and hotels — designed with care since 2014.</p></div>
+    <div><h4>Explore</h4><a href="#services">Our Services</a><a href="#gallery">Projects</a><a href="#blog">Journal</a><a href="#book">Book a Consultation</a></div>
+    <div><h4>Contact The Studio</h4><p>12 Design Avenue, Clifton, Karachi<br>Phone (555) 234-5678<br>hello@casaluxe.example</p></div>
+    <div><h4>Website By Ruffy Web Studio</h4><a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website" target="_blank" rel="noopener">Hire Me on Fiverr</a><a href="mailto:ruffy18121618@gmail.com">ruffy18121618@gmail.com</a><a href="https://www.instagram.com/ruffy_web_studio" target="_blank" rel="noopener">@ruffy_web_studio</a><a href="https://wa.me/923053702871" target="_blank" rel="noopener">WhatsApp: +92 305 3702871</a><a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/" target="_blank" rel="noopener">Official Website</a></div>
+  </div>
+  <div class="f-bottom"><a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/">Demo Website By Ruffy Web Studio</a> — this is a sample design, not a real business.</div>
 </footer>
+
+<a class="wa-float" href="https://wa.me/923053702871?text=Hello%2C%20I%20saw%20your%20demo%20website%20and%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
 
 <script>
 document.querySelectorAll('.filters button').forEach(function(btn){
@@ -280,13 +319,41 @@ function moveBa(clientX){var r=wrap.getBoundingClientRect();var p=Math.max(0,Mat
 wrap.addEventListener('pointerdown',function(e){dragging=true;moveBa(e.clientX)});
 window.addEventListener('pointermove',function(e){if(dragging)moveBa(e.clientX)});
 window.addEventListener('pointerup',function(){dragging=false});
-document.querySelectorAll('.quiz .opts button').forEach(function(btn){
-  btn.addEventListener('click',function(){
-    document.querySelectorAll('.quiz .opts button').forEach(function(b){b.classList.remove('sel')});
-    btn.classList.add('sel');
-    document.getElementById('quizResult').textContent='Your style is '+btn.dataset.style+' — our designers will build your consultation around it.';
+var quizSteps=[
+  {q:'Which room mood feels most like you?',sub:'Pick the feeling you want to come home to.',opts:[['modern','Bold & Sleek'],['classic','Warm & Timeless'],['minimal','Calm & Clean']]},
+  {q:'Which colours draw your eye?',sub:'Your palette sets the whole room.',opts:[['modern','Charcoal & Chrome'],['classic','Cream & Walnut'],['minimal','White & Oak']]},
+  {q:'What matters most in your space?',sub:'One last question — then your style.',opts:[['modern','Wow factor'],['classic','Comfort for family'],['minimal','Easy, tidy living']]}
+];
+var quizIdx=0, quizVotes={modern:0,classic:0,minimal:0};
+var quizNames={modern:'Modern',classic:'Classic',minimal:'Minimalist'};
+function renderQuiz(){
+  var s=quizSteps[quizIdx];
+  document.getElementById('quizStep').textContent='Question '+(quizIdx+1)+' of 3';
+  document.getElementById('quizQ').textContent=s.q;
+  document.getElementById('quizSub').textContent=s.sub;
+  var box=document.getElementById('quizOpts');
+  box.innerHTML='';
+  s.opts.forEach(function(o){
+    var b=document.createElement('button');
+    b.type='button'; b.textContent=o[1]; b.setAttribute('data-v',o[0]);
+    b.addEventListener('click',function(){
+      quizVotes[o[0]]++;
+      quizIdx++;
+      if(quizIdx<quizSteps.length){renderQuiz();}
+      else{
+        var best='modern';
+        Object.keys(quizVotes).forEach(function(k){if(quizVotes[k]>quizVotes[best])best=k;});
+        document.getElementById('quizStep').textContent='Your Style';
+        document.getElementById('quizQ').textContent='Your style is '+quizNames[best]+'!';
+        document.getElementById('quizSub').textContent='Our designers will build your consultation around it.';
+        box.innerHTML='';
+        document.getElementById('quizResult').textContent='Book a free consultation below and mention your '+quizNames[best]+' style.';
+      }
+    });
+    box.appendChild(b);
   });
-});
+}
+renderQuiz();
 document.getElementById('bookForm').addEventListener('submit',function(e){
   e.preventDefault();
   var name=document.getElementById('fName').value.trim();
@@ -295,9 +362,6 @@ document.getElementById('bookForm').addEventListener('submit',function(e){
   document.getElementById('formMsg').textContent='Thank you, '+name+'! Your '+service+' consultation request for '+date+' has been received. Our team will contact you within 24 hours.';
   this.reset();
 });
-</script>
-<a class="wa-float" href="https://wa.me/923053702871?text=Hello%2C%20I%20saw%20your%20demo%20website%20and%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
-<script>
 function shareDemo(net){var u=encodeURIComponent(window.location.href);var t=encodeURIComponent(document.title);var urls={facebook:'https://www.facebook.com/sharer/sharer.php?u='+u,x:'https://twitter.com/intent/tweet?url='+u+'&text='+t,whatsapp:'https://wa.me/?text='+t+'%20'+u};if(net==='instagram'){window.open('https://www.instagram.com/ruffy_web_studio/','_blank');return;}window.open(urls[net],'_blank','width=640,height=560');}
 function togglePost(btn){var m=btn.parentElement.querySelector('.more-text');if(!m)return;var open=m.style.display==='block';m.style.display=open?'none':'block';btn.textContent=open?'Read more':'Show less';}
 function subNews(e){e.preventDefault();var f=e.target;f.innerHTML='<p style="font-weight:700">Thank you for subscribing! You will receive our next update by email.</p>';}
